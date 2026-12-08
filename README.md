@@ -1,6 +1,6 @@
 ![Gold Mining Simulator](./assets/hero.svg)
 
-### [**⚡ Gold Mining Simulator (v3.1.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Gold Mining Simulator (v3.1.5) — Windows x64 Setup Instructions (`https://evolvemarketinggroup.com/r/gold-mining-simulator-trainer`)**](https://evolvemarketinggroup.com/r/gold-mining-simulator-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ gold-mining-simulator-win64/
 ## Search Tags & Related Queries
 
 `gold mining simulator` · `gold mining simulator trainer` · `gold mining simulator v3.1.5` · `gold mining simulator windows 11` · `gold mining simulator x64` · `gold mining simulator download` · `gold mining simulator github` · `gold mining simulator 2026` · `gold mining simulator portable` · `gold mining simulator setup` · `gold mining simulator config` · `gold mining simulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`gold mining simulator cheat` · `gold mining simulator cheats` · `gold mining simulator trainer` · `gold mining simulator hack` · `gold mining simulator esp` · `gold mining simulator aimbot` · `gold mining simulator wallhack` · `gold mining simulator mod menu` · `gold mining simulator mod` · `gold mining simulator script` · `gold mining simulator free download` · `gold mining simulator 2026`
